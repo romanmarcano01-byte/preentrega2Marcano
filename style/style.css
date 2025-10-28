@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&family=Cormorant:ital,wght@0,300..700;1,300..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+/* reset de estilos*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* fin de reset*/
+
+.contenedor-body{
+    background-color: bisque;
+}
+
+
+
+/*encabezado index*/
+
+header {
+    background-color: aquamarine;
+    color: red;
+    text-align: center;
+    
+}
+
+header nav ul {
+    list-style: none;
+}
+
+header nav ul li {
+    display: inline;
+    margin: 10px;
+}
+
+header nav ul li a {
+    color: black;
+    text-decoration: none;
+}
+
+header nav ul li p {
+    color: blue;
+    text-decoration: underline;
+    font-size: 28px;
+    font-family: "Nunito Sans", sans-serif;
+}
+
+.carrusel {
+    width: 550px;
+    border: 1px solid #000;
+}
+
+.carrusel img {
+    width: 100%;
+    height: auto;
+    ;
+}
+
+.vespa {
+    width: 300px;
+    border: 1px solid #000;
+}
+
+.vespa img {
+    width: 100%;
+    height: auto;
+}
+
+.logo {
+    width: 100px;
+    margin: auto;
+}
+
+.logo img {
+    width: 100%;
+    height: auto;
+}
+
+
+
+
+
+
+
+/* fin encabezado index*/
+
+/* header de servicios */
