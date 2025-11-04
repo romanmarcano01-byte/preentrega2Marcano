@@ -1,29 +1,43 @@
 @import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&family=Cormorant:ital,wght@0,300..700;1,300..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
 
 /* reset de estilos*/
-* {
+*{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    
 }
 
 /* fin de reset*/
 
 .contenedor-body{
-    background-color: bisque;
+    background-color: #120d5b;
 }
+
 
 
 
 /*encabezado index*/
 
 header {
-    background-color: aquamarine;
+    height: 25vh;
+    display: flex;
+    justify-content: space-around;
+    background-color: #00001f;
     color: red;
     text-align: center;
-    
+    align-items: center;
+    position: sticky;
+    top
 }
 
+ul {
+    display : flex;
+    gap: 20px;
+}
+    li{
+        margin: 10px;
+}
 header nav ul {
     list-style: none;
 }
@@ -34,7 +48,7 @@ header nav ul li {
 }
 
 header nav ul li a {
-    color: black;
+    color: white;
     text-decoration: none;
 }
 
@@ -59,11 +73,18 @@ header nav ul li p {
 .vespa {
     width: 300px;
     border: 1px solid #000;
+    display: block;
+    height: 25vh;
+    width: 40vh;
+    display: flex;
+    flex-direction: column;
+  min-height: 100vh; /* O 100dvh para navegadores modernos */
 }
 
 .vespa img {
     width: 100%;
     height: auto;
+    
 }
 
 .logo {
@@ -76,6 +97,32 @@ header nav ul li p {
     height: auto;
 }
 
+body {
+    
+    background-color: #120d5b;
+    
+}
+
+.block {
+    display: block;
+    height: 25vh;
+    width: 40vh;
+}
+    
+footer {
+        height: 10vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+}
+
+.whatsapp-logo img {
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    width: 40px;
+    height: auto;
+}
 
 
 
