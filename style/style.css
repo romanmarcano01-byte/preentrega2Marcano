@@ -20,7 +20,8 @@
 /*encabezado index*/
 
 header {
-    height: 25vh;
+    
+    height: 12vh;
     display: flex;
     justify-content: space-around;
     background-color: #00001f;
@@ -28,22 +29,41 @@ header {
     text-align: center;
     align-items: center;
     position: sticky;
-    top
+    top: 0; 
+    z-index: 1000;
+    
 }
 
+a.nav-link.active{
+    text-decoration: none;
+    color: gold;
+}
+
+.navbar-collapse {
+    flex-grow: 0;
+}
+
+.container-fluid {
+    background-color: #1a198e;
+}
+    
+
 ul {
-    display : flex;
+    display: flex;
     gap: 20px;
 }
-    li{
-        margin: 10px;
+    .lista li{
+        padding: 5px;
+        border: 2px solid white;
+        border-radius: 5px;
+
 }
 header nav ul {
     list-style: none;
 }
 
 header nav ul li {
-    display: inline;
+    display:    inline;
     margin: 10px;
 }
 
@@ -56,11 +76,12 @@ header nav ul li p {
     color: blue;
     text-decoration: underline;
     font-size: 28px;
-    font-family: "Nunito Sans", sans-serif;
+    font-family:"Playfair Display", serif;
 }
 
 .carrusel {
-    width: 550px;
+    margin-top: 25vh;
+    width: auto;
     border: 1px solid #000;
 }
 
@@ -78,7 +99,7 @@ header nav ul li p {
     width: 40vh;
     display: flex;
     flex-direction: column;
-  min-height: 100vh; /* O 100dvh para navegadores modernos */
+  min-height: 75vh; /* O 100dvh para navegadores modernos */
 }
 
 .vespa img {
@@ -92,6 +113,10 @@ header nav ul li p {
     margin: auto;
 }
 
+.nav-link {
+    text-decoration: none;
+    color: whitesmoke;
+}
 .logo img {
     width: 100%;
     height: auto;
@@ -103,6 +128,13 @@ body {
     
 }
 
+.home{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
 .block {
     display: block;
     height: 25vh;
@@ -111,9 +143,34 @@ body {
     
 footer {
         height: 10vh;
-        display: flex;
+        /*display: flex;*/
+        grid-template-areas: 
+        "dd oo"
+        "rrss rrss";
         justify-content: center;
         align-items: center;
+}
+
+.instagram-logo img {
+    bottom: 100px;
+    right: 50px;
+    width: 40px;
+    height: auto;
+}
+
+.facebook-logo img {
+    bottom: 30px;
+    right: 50px;
+    width: 53px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.x-logo img {
+    bottom: 50px;
+    right: 50px;
+    width: 40px;
+    height: auto;
 }
 
 .whatsapp-logo img {
@@ -122,13 +179,117 @@ footer {
     right: 50px;
     width: 40px;
     height: auto;
+    z-index: 1100;
+    cursor: pointer;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-20px);
+    }
+    60% {
+        transform: translateY(-10px);
+    }
 }
 
 
+/* contacto */
+
+.cont-main {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.form {
+    width: 30vw;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    gap: 15px;
+    order: 2;
+}
+
+.feel-good {
+    order: 1;
+}
+.plaza-italia {
+    order: 3;
+}
+.punkrocker {
+    order: 4;
+}
+
+iframe {
+    width: 30vw;
+}
+
+input {
+    /*height: 5vh;*/
+    color: black;
+}
+
+@media (min-width: 320px) and (max-width: 430px) {
+    header{
+        height: auto;
+        display: grid;
+        grid-template-areas: 
+        "l t"
+        "nav nav"
+        ;
+        justify-items: center;
+        align-items: center;
+    }
+    .el{
+        grid-area: l;
+    }
+    .titulo{
+        grid-area: t;
+    }
+    nav {
+        grid-area: nav;
+    }
+
+    .lista li a{
+        font-size: /*0.6rem;*/
+    }
+
+    footer{
+        display: grid;
+        grid-template-areas: 
+        "dd oo"
+        "rs rs"
+        ;
+        justify-items: center;
+        align-items: center;
+        column-gap: 20px;
+    }
 
 
+}
 
+.der{
+    grid-area: dd;
+}
+.own{
+    grid-area: oo;
+}
 
+.rs{
+    grid-area: rs;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    list-style: none;
+}
 /* fin encabezado index*/
 
 /* header de servicios */
+
+
+
